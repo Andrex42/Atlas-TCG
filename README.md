@@ -1,53 +1,29 @@
 # AtlasTCG
 
-AtlasTCG is a tactical card and dice game for two players. Deploy chess-inspired pieces on a 5×5 board, spend dice to move or cast spells, and defeat your opponent’s King.
+**A head-to-head strategy game where chess-inspired armies meet spells and dice.**
 
-![AtlasTCG main menu](screenshots/menu.jpg)
+Choose a faction, bring your army onto a 5×5 battlefield, and fight your way to the opposing King. Every round gives you a fresh set of decisions: spend your dice to bring in reinforcements, move a piece into position, or keep a spell ready for your opponent’s next move.
 
-## How to play
+[Download the Windows alpha](https://github.com/Andrex42/Atlas-TCG/archive/refs/heads/main.zip)
 
-Download the ZIP for your platform, extract it, and launch AtlasTCG. On Windows, run `AtlasTCG.exe`. [GitHub releases](https://github.com/DeltaDevs1/AtlasTCG/releases)
+![A Lingra versus Xiphos match with two pieces deployed, a hand of spells, and dice reserves](screenshots/partita.jpg)
 
-- **Online.** Open the Play menu. One player hosts a match and shares the room code. The other chooses Join and enters the code.
-- **Two instances on one PC.** In the first instance, choose Host Locally. In the second, choose Join and enter the address shown in the lobby, such as `127.0.0.1:7777`. Leave the field blank if the host uses the default port.
-- **In the lobby.** Both players choose a deck and select Ready.
+## The game
 
-![Local lobby with deck selection](screenshots/lobby.jpg)
+- **Position matters.** Each piece moves differently. Keep your King protected, bring allies together, and move into enemy territory to force a fight.
+- **Dice are your action budget.** Each die you spend on a summon, a move, or a spell leaves you with fewer options for the rest of the round. Matching a piece’s faction can unlock its deployment ability.
+- **Six factions.** Lingra, ZaerVassel, Kyklora, Paistots, Xiphos, and Nakashi each bring their own pieces and spells. Players alternate actions, so every move gives the opponent a chance to respond.
 
-## The match
+## Cards in play
 
-Each player starts with an army in reserve, a spell deck, and five dice. During preparation, you can discard a spell to adjust a die or spend a die to draw an extra card. Once both players are ready, they alternate actions: deploy a piece, move, cast a spell, or pass. Moving into an occupied enemy square can start a fight. Two consecutive passes end the action phase and trigger end-of-turn resolution.
+| Hoplite | Paladin | Reposition |
+|:---:|:---:|:---:|
+| [![Hoplite card and movement preview](screenshots/carta-oplita.jpg)](screenshots/carta-oplita.jpg) | [![Paladin card and Aura preview](screenshots/carta-paladino.jpg)](screenshots/carta-paladino.jpg) | [![Reposition spell preview](screenshots/carta-riposizionare.jpg)](screenshots/carta-riposizionare.jpg) |
 
-The six factions are **Lingra**, **ZaerVassel**, **Kyklora**, **Paistots**, **Xiphos**, and **Nakashi**. When every die spent to deploy a piece matches its faction, the matching payment can trigger its deployment ability.
+[Main menu](screenshots/menu.jpg) · [Deck selection](screenshots/lobby.jpg) · [Round preparation](screenshots/preparazione.jpg)
 
-![Local match between Lingra and Xiphos with a Hoplite and a Paladin on the board](screenshots/partita.jpg)
+## Play the alpha
 
-### In-game card previews
+On Windows, extract the full archive and run `AtlasTCG.exe` from the extracted folder. To play online, host a match and share the room code with a friend. You can also play locally by running two instances on the same PC.
 
-These screenshots come from a local match in Windows alpha 0.5.0. The build displays its interface and card text in Italian.
-
-| Card | Preview |
-|---|---|
-| **Hoplite** · Lingra piece | [Cost, stats, and legal movement squares](screenshots/carta-oplita.jpg) |
-| **Paladin** · Xiphos piece | [Stats and the Aura tooltip](screenshots/carta-paladino.jpg) |
-| **Reposition** · Spell | [Hand preview and spell effect](screenshots/carta-riposizionare.jpg) |
-
-[Second-turn preparation showing the hand, reserves, and dice](screenshots/preparazione.jpg)
-
-## Open the Unity project
-
-1. In Unity Hub, open the repository root containing `Assets`, `Packages`, and `ProjectSettings`.
-2. Use **Unity 6000.3.10f1** and wait for the project and packages to import.
-3. Open `Assets/Scenes/MainMenuScene.unity`. To test a match, connect a second process running a standalone build or a separate instance.
-
-The project uses Netcode for GameObjects, Unity Transport, and Relay for multiplayer, URP for rendering, and SQLite for the card catalog and local decks. The build includes `MainMenuScene` and `GameScene`.
-
-## Documentation
-
-The linked project documentation is in Italian.
-
-- [PC player guide](Docs/Giocare/ManualePC.md) and [quick controls](Docs/Giocare/ComandiRapidi.md)
-- [Rulebook](Docs/GameDesign/Regolamento.md) and [differences between the rules and the current build](Docs/GameDesign/DifferenzeEChiarimenti.md)
-- [Architecture](Docs/Tecnica/Architettura.md) and [networking](Docs/Tecnica/Networking.md)
-- [Setup and builds](Docs/Sviluppo/AvvioEBuild.md) and [verification](Docs/Sviluppo/Verifiche.md)
-
+Screenshots are from Windows alpha 0.5.0. The build shown uses Italian for its interface and card text.
